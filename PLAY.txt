@@ -1,0 +1,18 @@
+HOPMATE
+Run the included game on Windows, macOS or Linux.
+
+1. Extract the entire ZIP into a writable folder.
+2. With Node.js 22.13 or newer installed, open a terminal in the Hopmate folder.
+3. Run: node start.mjs
+4. Open http://127.0.0.1:8080 in your browser. Stop the server with Ctrl+C.
+
+This launcher uses the included browser build and the game's own scoring API.
+No npm install, cloud account or internet connection is needed to play.
+Scores persist across restarts in data/hopmate.sqlite. This local leaderboard
+starts empty. All browsers playing on the same server share its leaderboard.
+To play on a trusted LAN, set HOST to 0.0.0.0 before starting the server.
+Other players can open http://<server-LAN-IP>:8080. PORT overrides port 8080.
+
+The full hosted source is included in app/, game/, worker/, public/ and db/.
+The database migration is in drizzle/. The README describes the hosted starter.
+Run node scripts/verify-game.mjs to test the rules and scoring API.
